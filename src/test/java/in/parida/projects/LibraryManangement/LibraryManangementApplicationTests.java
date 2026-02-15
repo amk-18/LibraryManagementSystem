@@ -1,0 +1,13 @@
+package in.parida.projects.LibraryManangement;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class LibraryManangementApplicationTests {
+
+	@Test
+	void contextLoads() {
+	}
+
+}
